@@ -14,3 +14,7 @@ Sidegram is an unofficial Telegram client for iPhone with customizable profiles,
 ## Download
 
 [Get Sidegram](https://github.com/nrdem/Sidegram/releases)
+
+## Source code
+
+The iOS project and its build files are in [ios/](ios/). Run build commands from that directory.

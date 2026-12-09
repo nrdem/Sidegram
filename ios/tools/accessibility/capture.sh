@@ -5,7 +5,7 @@ set -euo pipefail
 [ $# -eq 2 ] || { echo "usage: $0 <udid> <screen-id>" >&2; exit 2; }
 UDID=$1; ID=$2
 AXE=${AXE:-$HOME/.local/opt/axe/axe}
-ROOT=$(git rev-parse --show-toplevel)
+ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)
 OUT="$ROOT/build/accessibility/$ID"
 mkdir -p "$OUT"
 xcrun simctl io "$UDID" screenshot "$OUT/screen.png" >/dev/null 2>&1
