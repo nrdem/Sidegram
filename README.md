@@ -1,4 +1,4 @@
-<img width="1280" height="640" alt="Sidegram-cover-minimal" src="https://github.com/user-attachments/assets/10e29b4e-4108-472e-9f08-d3ff8c1c5b96" />
+<img width="640" height="320" alt="Sidegram-cover-minimal" src="https://github.com/user-attachments/assets/10e29b4e-4108-472e-9f08-d3ff8c1c5b96" />
 
 # Sidegram
 
