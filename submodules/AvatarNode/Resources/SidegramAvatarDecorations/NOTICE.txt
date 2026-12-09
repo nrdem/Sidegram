@@ -1,0 +1,25 @@
+Sidegram local-only decoration examples
+
+APNG assets in this folder are original animations and the PNG assets are static first frames of Discord avatar decoration artwork downloaded from Discord's public CDN. They remain Discord artwork and are included only in this user's private local Sidegram build, at the user's request.
+
+Names and CDN asset hashes:
+- spooky-cat-ears.png — a_33656b7ed12cde00c1826b654cf65590
+- cozy-cat.png — a_77b7b6a740a9451e1ef39c0252154ef8
+- fox-hat.png — a_7d305bca6cf371df98c059f9d2ef05e4
+- sakura-warrior.png — a_7cf09c7e78d6eb35ae354acc1d5cc676
+- hugh-the-rainbow.png — a_0c0eeb351ae2cf48c6e1eee2cae49d40
+- phoenix.png — a_0e839cd79500e7b68e2bbbed54790c28
+- steampunk-cat-ears.png — a_1acbe609daec21fa5b866df9e5a42cb7
+- playful-lofi-cat.png — a_96f65d0aacc4a94b50ef7fb656d5826d
+- berry-bunny.png — a_b70f0a0cecf3097eae17a8f7d8c659a8
+- hunny-bunnies.png — a_1f2df17cd18e322d446dea49549dedf4
+- bunny-zzzs.png — a_f438bb9b2f25ac55058fc169ecc8096e
+- lovestruck.png — a_7f44d538ec830f479605f7bf8720afda
+- sakura-scholar.png — a_e0a2df84cf7eb8e098a13e37ec9027c1
+
+Source endpoint: https://cdn.discordapp.com/avatar-decoration-presets/{asset_hash}.png?size=240
+The name/hash mapping was cross-checked against the public effects.json index at https://github.com/wickstudio/Discord-Avatar-Decoration-Bot/blob/main/effects.json.
+
+Animated source: https://cdn.discordapp.com/avatar-decoration-presets/{asset_hash}.png?size=160&passthrough=true
+
+Discord Anime collection additions: Cat Ears, Ki Energy, Heartbloom, Dismay, In Tears, Soul Leaving Body. The APNGs are from the same Discord CDN endpoint.

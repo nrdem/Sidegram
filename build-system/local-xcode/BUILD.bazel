@@ -1,0 +1,21 @@
+load("@build_bazel_apple_support//xcode:xcode_config.bzl", "xcode_config")
+load("@build_bazel_apple_support//xcode:xcode_version.bzl", "xcode_version")
+
+package(default_visibility = ["//visibility:public"])
+
+xcode_version(
+    name = "xcode_27_2",
+    version = "27.2.0.27B52",
+    aliases = ["27.2", "27B52"],
+    default_ios_sdk_version = "27.2",
+    default_macos_sdk_version = "27.2",
+    default_tvos_sdk_version = "27.2",
+    default_visionos_sdk_version = "27.2",
+    default_watchos_sdk_version = "27.2",
+)
+
+xcode_config(
+    name = "installed",
+    default = ":xcode_27_2",
+    versions = [":xcode_27_2"],
+)
