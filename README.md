@@ -1,4 +1,5 @@
 <img width="1280" height="640" alt="Sidegram-cover-minimal" src="https://github.com/user-attachments/assets/10e29b4e-4108-472e-9f08-d3ff8c1c5b96" />
+
 # Sidegram
 
 Sidegram is an unofficial Telegram client for iPhone with customizable profiles, music features, and extra chat controls. Based on Telegram for iOS 13.2.
