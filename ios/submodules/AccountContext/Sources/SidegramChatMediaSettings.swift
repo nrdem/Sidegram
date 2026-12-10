@@ -139,7 +139,7 @@ public struct SidegramProfilePalette: Codable, Equatable {
 }
 
 public enum SidegramGhostOption: String {
-    case enabled, messages, stories, online, typing, protectViewOnce, revealOnSend, autoOffline
+    case enabled, messages, stories, online, typing, revealOnSend, autoOffline
     case chatListButton, homeScreenShortcut
 
     private static let revision = ValuePipe<Void>()

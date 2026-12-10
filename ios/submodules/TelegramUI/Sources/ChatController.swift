@@ -1009,16 +1009,6 @@ public final class ChatControllerImpl: TelegramBaseController, ChatController, G
                 return true
             }
             
-            if message.minAutoremoveOrClearTimeout == viewOnceTimeout,
-               message.effectivelyIncoming(self.context.account.peerId),
-               SidegramGhostOption.protectViewOnce.hides(self.context.account.peerId, peerId: message.id.peerId) {
-                let controller = textAlertController(context: self.context, updatedPresentationData: self.updatedPresentationData, title: "Одноразовое медиа", text: "Режим призрака не открыл медиа, чтобы сохранить доступный просмотр.", actions: [
-                    TextAlertAction(type: .defaultAction, title: self.presentationData.strings.Common_OK, action: {})
-                ])
-                self.present(controller, in: .window(.root))
-                return false
-            }
-
             self.commitPurposefulAction()
             self.dismissAllTooltips()
             
@@ -9491,7 +9481,7 @@ public final class ChatControllerImpl: TelegramBaseController, ChatController, G
         let validRedirect = path.range(of: #"^/t/[A-Za-z0-9]+/?$"#, options: .regularExpression) != nil
         guard (["tiktok.com", "www.tiktok.com"].contains(host) && (validPost || validRedirect))
                 || (["vm.tiktok.com", "vt.tiktok.com"].contains(host) && validShort),
-              let endpoint = URL(string: "https://45.158.185.224/v1/tiktok"),
+              let endpoint = URL(string: "https://api.67671488.xyz/v1/tiktok"),
               let body = try? JSONSerialization.data(withJSONObject: ["url": "https://" + host + path]) else { return false }
 
         let peer = self.presentationInterfaceState.renderedPeer?.peer

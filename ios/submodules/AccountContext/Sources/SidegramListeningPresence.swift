@@ -188,7 +188,6 @@ public final class SidegramListeningPublisher {
     private func update() {
         guard let context = self.context else { return }
         let current = self.currentTrack(context: context)
-        SidegramListeningPresence.updateLocalSnapshot(peerId: context.account.peerId, track: current)
         let fileId = current?.1.media.fileId
         if self.artworkFileId != fileId {
             self.artworkFileId = fileId
@@ -197,7 +196,7 @@ public final class SidegramListeningPublisher {
             if let (track, file) = current {
                 self.artwork.set((self.loadArtwork(file, track.title, track.artist)
                 |> deliverOnMainQueue).start(next: { [weak self] cover in
-                    guard let self, self.artworkFileId == fileId, let cover else { return }
+                    guard let self, self.artworkFileId == fileId, let cover, self.cover != cover else { return }
                     self.cover = cover
                     DispatchQueue.main.async { [weak self] in self?.update() }
                 }))
@@ -205,6 +204,8 @@ public final class SidegramListeningPublisher {
         }
         var track = current?.0
         track?.cover = self.cover
+        let localTrack = track.flatMap { track in current.map { (track, $0.1) } }
+        SidegramListeningPresence.updateLocalSnapshot(peerId: context.account.peerId, track: localTrack)
         if track != nil && self.timer == nil {
             let timer = Foundation.Timer(timeInterval: 4, repeats: true) { [weak self] _ in
                 self?.update()

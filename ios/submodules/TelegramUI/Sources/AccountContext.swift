@@ -686,7 +686,7 @@ public final class AccountContextImpl: AccountContext {
             self.sidegramListeningPublisher = SidegramListeningPublisher(context: self, loadArtwork: { [weak self] file, title, artist in
                 guard let self else { return .single(nil) }
                 let size = CGSize(width: 48, height: 48)
-                let albumArt = SidegramLocalMusic.albumArt(file: file, title: title, artist: artist)
+                let albumArt = SidegramLocalMusic.albumArt(file: nil, title: title, artist: artist)
                 let arguments = TransformImageArguments(corners: ImageCorners(radius: 0), imageSize: size, boundingSize: size, intrinsicInsets: .zero)
                 let embedded = playerAlbumArt(engine: self.engine, fileReference: file, albumArt: nil,
                                               thumbnail: true, drawPlaceholderWhenEmpty: false, attemptSynchronously: true)
@@ -700,7 +700,7 @@ public final class AccountContextImpl: AccountContext {
                     let format = UIGraphicsImageRendererFormat()
                     format.scale = 1
                     format.opaque = true
-                    for side: CGFloat in [48, 36, 24] {
+                    for side: CGFloat in [48, 36, 24, 16] {
                         let size = CGSize(width: side, height: side)
                         let thumbnail = UIGraphicsImageRenderer(size: size, format: format).image { _ in
                             image.draw(in: CGRect(origin: .zero, size: size))
@@ -712,7 +712,6 @@ public final class AccountContextImpl: AccountContext {
                     return nil
                 }
                 |> filter { $0 != nil }
-                |> take(1)
             })
         }
     }

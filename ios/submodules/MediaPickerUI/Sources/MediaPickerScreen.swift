@@ -4969,6 +4969,7 @@ public func avatarMediaPickerController(
                     performDelete()
                 }
             )
+            mediaPickerController.hidesGalleryCamera = SidegramChatMediaSettings.hideGalleryCamera
             mediaPickerController.showsAvatarEmojiEntry = allowsEmojiAvatar
             mediaPickerController.customSelection = { controller, result in
                 if let result = result as? PHAsset {

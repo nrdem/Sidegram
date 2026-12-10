@@ -903,7 +903,6 @@ private func makeSidegramSettingsController(context: AccountContext, screen: Sid
         (.stories, "Не отмечать истории просмотренными"),
         (.online, "Не показывать «В сети»"),
         (.typing, "Не показывать набор текста"),
-        (.protectViewOnce, "Не открывать одноразовые медиа"),
         (.revealOnSend, "Раскрываться при отправке"),
         (.autoOffline, "Автоматически возвращаться в режим призрака")
     ]

@@ -87,7 +87,7 @@ public final class SidegramAppearanceSync {
         var expires: Date
     }
 
-    private let endpoint = URL(string: "https://45.158.185.224")!
+    private let endpoint = URL(string: "https://api.67671488.xyz")!
     private let lock = NSLock()
     private var cache: [PeerId: CacheEntry] = [:]
     private var pendingReads = Set<PeerId>()

@@ -15,7 +15,9 @@ Telegram/SiriIntents/IntentHandler.swift
 Telegram/SiriIntents/IntentMessages.swift
 Telegram/SiriIntents/SiriSendMessageTarget.swift
 submodules/AccountContext/Sources/FetchMediaUtils.swift
+submodules/AccountContext/Sources/SidegramAppearanceSync.swift
 submodules/AccountContext/Sources/SidegramChatMediaSettings.swift
+submodules/AccountContext/Sources/SidegramListeningPresence.swift
 submodules/AccountContext/Sources/UniversalVideoNode.swift
 submodules/AvatarNode/Sources/AvatarNode.swift
 submodules/AvatarNode/Sources/PeerAvatar.swift
@@ -76,6 +78,7 @@ submodules/TelegramUI/Components/StickerPickerScreen/Sources/StickerPickerScreen
 submodules/TelegramUI/Components/Stories/StoryContainerScreen/Sources/StoryChatContent.swift
 submodules/TelegramUI/Components/TelegramAccountAuxiliaryMethods/Sources/TelegramAccountAuxiliaryMethods.swift
 submodules/TelegramUI/Sources/AppDelegate.swift
+submodules/TelegramUI/Sources/Chat/ChatControllerLoadDisplayNode.swift
 submodules/TelegramUI/Sources/ChatController.swift
 submodules/TelegramUI/Sources/ChatControllerContentData.swift
 submodules/TelegramUI/Sources/ChatControllerNode.swift

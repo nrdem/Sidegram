@@ -29,7 +29,7 @@ public struct SidegramLyrics: Decodable {
     public let text: String
     public let lines: [Line]?
 
-    private static let endpoint = URL(string: "https://45.158.185.224/v1/lyrics")!
+    private static let endpoint = URL(string: "https://api.67671488.xyz/v1/lyrics")!
     private static var pending: [Track: [(Result<Self, Failure>) -> Void]] = [:]
     private static var cache: [Track: (result: Result<Self, Failure>, expires: Double)] = [:]
 
